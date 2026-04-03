@@ -1,0 +1,12 @@
+name: hermes-skill-creator
+version: 1.0.0
+description: "Guide for creating well-structured Hermes Agent skills — covers the agentskills.io format, content organization, and publishing workflow"
+author: Community
+license: MIT
+tags:
+  - hermes
+  - skills
+  - agent
+  - authoring
+  - meta
+  - agentskills
